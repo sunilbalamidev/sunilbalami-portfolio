@@ -1,12 +1,28 @@
 import type { MetadataRoute } from "next";
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://sunilbalami.dev";
+const BASE_URL = "https://sunilbalami-portfolio.vercel.app";
 
+export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    { url: `${base}/`, lastModified: new Date() },
-    { url: `${base}/projects`, lastModified: new Date() },
-    { url: `${base}/ai`, lastModified: new Date() },
-    { url: `${base}/contact`, lastModified: new Date() },
+    {
+      url: `${BASE_URL}/`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${BASE_URL}/projects`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${BASE_URL}/ai`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${BASE_URL}/about`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${BASE_URL}/contact`,
+      lastModified: new Date(),
+    },
   ];
 }

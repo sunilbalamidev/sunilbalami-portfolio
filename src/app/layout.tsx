@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     shortcut: ["/favicon.ico"],
   },
 
-  metadataBase: new URL("https://sunilbalami.dev"), // change later
+  metadataBase: new URL("https://sunilbalami-portfolio.vercel.app/"),
   title: {
     default:
       "Sunil Balami — Application Integration & Automation Engineer • Sydney",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
       "Sunil Balami — Application Integration & Automation Engineer • Sydney",
     description:
       "AI automation, integrations, and full-stack products. Case studies + grounded ‘Ask my portfolio’ demo.",
-    url: "https://sunilbalami.dev",
+    url: "https://sunilbalami-portfolio.vercel.app/",
     siteName: "Sunil Balami",
     images: [
       {
